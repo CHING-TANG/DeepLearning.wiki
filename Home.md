@@ -7,7 +7,7 @@
     * [函數](#函數)
     * [linux](#linux)
 * [GAN](#GAN )
-* [LanguageModel](#LanguageModel)
+* [LanguageModel](#Language Model)
 * [文章生成](#文章生成)
 * [未分類](#未分類)
 * [隱私相關](#隱私相關)
