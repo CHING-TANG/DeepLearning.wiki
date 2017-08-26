@@ -1,17 +1,14 @@
-[TOC]
-TOC
-Table of Contents
 
-# **教學網址**: #
+## **教學網址**: 
 
-## **影片:** ##
-
+### **影片:**
 [莫煩](https://www.youtube.com/watch?v=EXsn02rMWX8&index=5&list=PLXO45tsB95cKI5AIlf5TxxFPzb-0zeVZ8)
-## **文章:** ##
+
+### **文章:** 
 [CSDN](http://blog.csdn.net/u011954647/article/details/52924933)
 [IT幫幫忙](http://ithelp.ithome.com.tw/articles/10187702)
 
-## **基礎** ##
+### **基礎** 
 
 [GFW](https://blog.gtwang.org/programming/tensorflow-google-machine-learning-software-library-tutorial/)
 
