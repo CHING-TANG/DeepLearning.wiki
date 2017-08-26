@@ -47,7 +47,7 @@
 
 ## [基礎](https://github.com/CHING-TANG/DeepLearning/wiki/Tensorflow-%E5%AD%B8%E7%BF%92) 
 
-## [函數](https://bitbucket.org/recordlearn/deep/wiki/函數) 
+## [函數](https://github.com/CHING-TANG/DeepLearning/wiki/%E5%87%BD%E6%95%B8) 
 
 ## [linux](https://bitbucket.org/recordlearn/deep/wiki/linux) 
 
