@@ -6,8 +6,8 @@
     * [基礎](#基礎)
     * [函數](#函數)
     * [linux](#linux)
-* [GAN](#GAN)
-* [Language-Model](#Language-Model)
+* [GAN](#gan )
+* [Language Model](#language-model)
 * [文章生成](#文章生成)
 * [未分類](#未分類)
 * [隱私相關](#隱私相關)
@@ -51,7 +51,7 @@
 
 ## [linux](https://bitbucket.org/recordlearn/deep/wiki/linux) 
 
-# GAN 
+# **GAN:**
 
 [GAN技巧](https://github.com/soumith/ganhacks)
 
@@ -65,7 +65,7 @@
 
 [手把手](http://nooverfit.com/wp/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E5%86%99%E4%B8%80%E4%B8%AA%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C-%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C%E4%BB%A3/)
 
-# Language-Model 
+# Language Model 
 
 [Text generation using deep recurrent neural networks](http://deeplearningathome.com/2016/10/Text-generation-using-deep-recurrent-neural-networks.html) 
 
