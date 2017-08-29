@@ -4,5 +4,5 @@
  
 2. **Generalization:** In this method, individual values of attributes are replaced by with a broader category. For example, the value '19' of the attribute 'Age' may be replaced by ' ≤ 20', the value '23' by '20 < Age ≤ 30' , etc.
 
-![k-anonymization_01](https://github.com/CHING-TANG/DeepLearning/wiki/image\k-anonymization_01.PNG)
-![k-anonymization_02](https://github.com/CHING-TANG/DeepLearning/wiki/image\k-anonymization_02.PNG)
+![k-anonymization_01](https://github.com/CHING-TANG/DeepLearning/wiki/image/k-anonymization_01.png)
+![k-anonymization_02](https://github.com/CHING-TANG/DeepLearning/wiki/image/k-anonymization_02.png)
