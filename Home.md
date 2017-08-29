@@ -85,8 +85,8 @@
 
 # [隱私相關](https://github.com/CHING-TANG/DeepLearning/wiki/%E9%9A%B1%E7%A7%81%E7%9B%B8%E9%97%9C) #
 
-# [數學名詞](https://bitbucket.org/recordlearn/deep/wiki/%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E) #
+# [數學名詞](https://github.com/CHING-TANG/DeepLearning/wiki/%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E) #
 
-# [paper技巧](https://bitbucket.org/recordlearn/deep/wiki/paper%E6%8A%80%E5%B7%A7) #
+# [paper技巧](https://github.com/CHING-TANG/DeepLearning/wiki/paper%E6%8A%80%E5%B7%A7) #
 
 # [開源數據資料](https://bitbucket.org/recordlearn/deep/wiki/%E9%96%8B%E6%BA%90%E6%95%B8%E6%93%9A%E8%B3%87%E6%96%99) #
