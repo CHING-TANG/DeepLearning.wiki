@@ -89,4 +89,4 @@
 
 # [paper技巧](https://github.com/CHING-TANG/DeepLearning/wiki/paper%E6%8A%80%E5%B7%A7) #
 
-# [開源數據資料](https://bitbucket.org/recordlearn/deep/wiki/%E9%96%8B%E6%BA%90%E6%95%B8%E6%93%9A%E8%B3%87%E6%96%99) #
+# [開源數據資料](https://github.com/CHING-TANG/DeepLearning/wiki/%E9%96%8B%E6%BA%90%E6%95%B8%E6%93%9A%E8%B3%87%E6%96%99) #
