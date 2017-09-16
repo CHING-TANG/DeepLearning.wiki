@@ -43,6 +43,8 @@
 
 [CTOLib 簡單的範例](https://www.ctolib.com/TensorFlow-Examples.html)
 
+[tensorflow tutorial](https://github.com/astorfi/TensorFlow-World-Resources)
+
 # **練習:** 
 
 ## [基礎](https://github.com/CHING-TANG/DeepLearning/wiki/Tensorflow-%E5%AD%B8%E7%BF%92) 
