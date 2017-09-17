@@ -87,6 +87,8 @@
 
 [一些例子](http://blog.csdn.net/isuccess88/article/details/69676819)
 
+[例子2](http://www.itread01.com/articles/1490965042.html)
+
 # [隱私相關](https://github.com/CHING-TANG/DeepLearning/wiki/%E9%9A%B1%E7%A7%81%E7%9B%B8%E9%97%9C) #
 
 # [數學名詞](https://github.com/CHING-TANG/DeepLearning/wiki/%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E) #
