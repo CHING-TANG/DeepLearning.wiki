@@ -1,3 +1,5 @@
+[參考網址](https://segmentfault.com/a/1190000002462365#articleHeader9)
+
 ### Key Exchange
 安全目標：當竊聽者獲取所有通信文本後，密鑰K仍然是不可辨認的。
 ### 安全性
